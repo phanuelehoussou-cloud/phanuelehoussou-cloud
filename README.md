@@ -1,102 +1,140 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Phanuel%20Ehoussou&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI%20Builder&descAlignY=62&descSize=18" width="100%" alt="Phanuel Ehoussou Header Banner" />
 
-  <a href="https://portfolio-ph-king.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+%26+AI+Agent+Builder;Software+Engineering+Student+%40+IIT+(C%C3%B4te+d'Ivoire);Building+AI+Assistants%2C+Web+%26+Desktop+Apps;Python+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+C%23+%E2%80%A2+React" alt="Typing SVG" />
+<!-- HERO BANNER -->
+<a href="https://portfolio-ph-king.vercel.app">
+  <img src="./assets/hero.svg" width="100%" alt="Phanuel Ehoussou — Neural Architect Console" />
+</a>
+
+<br />
+
+<!-- IN-README ANCHOR NAVIGATION -->
+<p>
+  <a href="#ecosystem"><img src="./assets/nav-ecosystem.svg" width="19%" alt="Ecosystem" /></a>
+  <a href="#builds"><img src="./assets/nav-builds.svg" width="19%" alt="Flagship Builds" /></a>
+  <a href="#stack"><img src="./assets/nav-stack.svg" width="19%" alt="Tech Matrix" /></a>
+  <a href="#telemetry"><img src="./assets/nav-telemetry.svg" width="19%" alt="Telemetry" /></a>
+  <a href="#connect"><img src="./assets/nav-connect.svg" width="19%" alt="Connect" /></a>
+</p>
+
+<!-- 01 · ENGINEERING ECOSYSTEM -->
+<a id="ecosystem"></a>
+<img src="./assets/section-ecosystem.svg" width="100%" alt="Engineering Ecosystem" />
+
+<img src="./assets/ecosystem.svg" width="100%" alt="System Architecture Flow" />
+
+<br />
+
+<!-- 02 · FLAGSHIP BUILDS -->
+<a id="builds"></a>
+<img src="./assets/section-builds.svg" width="100%" alt="Flagship Builds" />
+
+<p>
+  <a href="https://github.com/phanuelehoussou-cloud/agent_ph.ai">
+    <img src="./assets/card-agent-ph.svg" width="49%" alt="ph_king AI Agent" />
   </a>
+  <a href="https://github.com/phanuelehoussou-cloud/PH.AI">
+    <img src="./assets/card-ph-ai.svg" width="49%" alt="PH.AI Voice Assistant" />
+  </a>
+</p>
 
-  <p>
-    <a href="https://portfolio-ph-king.vercel.app">
-      <img src="https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:phanuelehoussou@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <img src="https://img.shields.io/badge/Location-Grand--Bassam%2C_C%C3%B4te_d'Ivoire-1E293B?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Location" />
-  </p>
-</div>
+<p>
+  <a href="https://github.com/phanuelehoussou-cloud/Projet_AlloCamion">
+    <img src="./assets/card-allocamion.svg" width="49%" alt="AllôCamion Platform" />
+  </a>
+  <a href="https://github.com/phanuelehoussou-cloud/projet_hackathon">
+    <img src="./assets/card-eduia.svg" width="49%" alt="EduIA School Tutor" />
+  </a>
+</p>
 
----
+<p>
+  <a href="https://github.com/phanuelehoussou-cloud/Gestion_Universite">
+    <img src="./assets/card-universite.svg" width="49%" alt="IIT University Manager" />
+  </a>
+  <a href="https://github.com/phanuelehoussou-cloud/portfolio">
+    <img src="./assets/card-portfolio.svg" width="49%" alt="Interactive Developer Portfolio" />
+  </a>
+</p>
 
-### 👋 About Me
-
-I'm **Phanuel Ehoussou**, a **Software Engineering student** at the **Institut Ivoirien de Technologie (IIT)** in Grand-Bassam, Côte d'Ivoire 🇨🇮.  
-I love turning ideas into practical software — from **autonomous AI assistants & voice agents** to **full-stack web platforms** and **enterprise desktop applications**.
-
-- 🔭 Currently building **AI agents**, **full-stack web apps**, and **desktop systems** (`AllôCamion`, `ph_king`)
-- 🧠 Passionate about **Applied AI / LLMs**, **Backend Engineering**, and **Clean Software Architecture**
-- 🌐 Check out my interactive CV & projects at **[portfolio-ph-king.vercel.app](https://portfolio-ph-king.vercel.app)**
-- 📫 Reach me at **phanuelehoussou@gmail.com**
-
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
-
-**AI, Databases & DevOps**
-
-![OpenAI](https://img.shields.io/badge/OpenAI_Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<p>
+  <a href="https://agentphai.vercel.app">
+    <img src="./assets/cta-agent-demo.svg" width="49%" alt="Launch ph_king AI Agent Live" />
+  </a>
+  <a href="https://portfolio-ph-king.vercel.app">
+    <img src="./assets/cta-portfolio.svg" width="49%" alt="Explore Interactive Portfolio" />
+  </a>
+</p>
 
 </div>
 
----
+<!-- INTERACTIVE DRAWERS -->
+<details>
+  <summary><b>⚡ Recruiter Quick-Brief — Internship, AI &amp; Engineering Snapshot</b></summary>
+  <br />
+  <div align="center">
+    <img src="./assets/recruiter-brief.svg" width="100%" alt="Recruiter Snapshot" />
+    <p>
+      <a href="mailto:phanuelehoussou@gmail.com?subject=Internship%20Opportunity%20-%20Phanuel%20Ehoussou">
+        <img src="https://img.shields.io/badge/Internship_Inquiry-Send_Email-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Internship Inquiry" />
+      </a>
+      <a href="mailto:phanuelehoussou@gmail.com?subject=AI%20%2F%20Software%20Collaboration">
+        <img src="https://img.shields.io/badge/AI_%26_Tech_Collab-Let's_Build-00E5FF?style=for-the-badge&logo=openai&logoColor=black" alt="AI Collaboration" />
+      </a>
+      <a href="https://portfolio-ph-king.vercel.app">
+        <img src="https://img.shields.io/badge/Interactive_CV-Open_Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Interactive CV" />
+      </a>
+    </p>
+  </div>
+</details>
 
-### 🚀 Featured Projects
+<details>
+  <summary><b>🗺️ Extended Project Directory — Web, Django, Scraping &amp; Academic Systems</b></summary>
+  <br />
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🤖 **[agent_ph.ai](https://github.com/phanuelehoussou-cloud/agent_ph.ai)** | **ph_king** — Full-stack personal AI agent with Telegram bot, web UI, reminders, PDF generation & confirmation-gated Gmail integration. | `TypeScript` `Fastify` `React` `Drizzle` `OpenAI Agents` `Docker` |
-| 🎙️ **[PH.AI](https://github.com/phanuelehoussou-cloud/PH.AI)** | Windows voice-activated AI assistant featuring wake-word detection, speech recognition, Groq LLM reasoning & Edge TTS output. | `Python` `Groq API` `SpeechRecognition` `Edge TTS` |
-| 🚚 **[Projet_AlloCamion](https://github.com/phanuelehoussou-cloud/Projet_AlloCamion)** | **AllôCamion** — 13-module desktop platform centralizing moving-service operations (clients, quotes, bookings, fleet & payments). | `Java` `JavaFX` `PostgreSQL` `Maven` |
-| 🎓 **[projet_hackathon](https://github.com/phanuelehoussou-cloud/projet_hackathon)** | **EduIA** — Hackathon web & voice AI tutor tailored for Ivorian students with subject-scoped coaching across core disciplines. | `Python` `Flask` `Groq` `Voice AI` |
-| 🏛️ **[Gestion_Universite](https://github.com/phanuelehoussou-cloud/Gestion_Universite)** | N-tier university management system for IIT handling enrollments, payments, conflict-free timetables, rooms & attendance. | `C#` `WinForms` `SQL Server` `T-SQL` |
-| 🌐 **[portfolio](https://github.com/phanuelehoussou-cloud/portfolio)** | Responsive interactive developer portfolio & online CV deployed live on Vercel. | `React 19` `Vite` `Bootstrap 5` `Vercel` |
+| Repository | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[agent_ph.ai](https://github.com/phanuelehoussou-cloud/agent_ph.ai)** | Autonomous AI Agent | `TypeScript` `Fastify` `React 19` `Drizzle` `OpenAI Agents` | Live on [agentphai.vercel.app](https://agentphai.vercel.app) · Telegram bot + Gmail confirmation workflow |
+| **[PH.AI](https://github.com/phanuelehoussou-cloud/PH.AI)** | Voice AI Assistant | `Python` `Groq API` `SpeechRecognition` `Edge TTS` | Wake-word detection & Windows startup voice companion |
+| **[Projet_AlloCamion](https://github.com/phanuelehoussou-cloud/Projet_AlloCamion)** | Logistics Desktop App | `Java` `JavaFX` `PostgreSQL` `Maven` | 13-module moving operations & billing platform |
+| **[projet_hackathon](https://github.com/phanuelehoussou-cloud/projet_hackathon)** | EdTech AI Tutor | `Python` `Flask` `Groq LLM` `Edge TTS` | Subject-scoped web & voice tutor for Ivorian students |
+| **[Gestion_Universite](https://github.com/phanuelehoussou-cloud/Gestion_Universite)** | Enterprise Desktop | `C#` `WinForms` `SQL Server` `T-SQL` | N-tier university administration & conflict-free scheduling |
+| **[portfolio](https://github.com/phanuelehoussou-cloud/portfolio)** | Personal Website | `React 19` `Vite` `Bootstrap 5` | Live on [portfolio-ph-king.vercel.app](https://portfolio-ph-king.vercel.app) |
+| **[biblioIIT](https://github.com/phanuelehoussou-cloud/biblioIIT)** | Web Application | `Python` `Django` | Library management platform for IIT |
+| **[scaping_ama](https://github.com/phanuelehoussou-cloud/scaping_ama)** & **[AnalyseComparative](https://github.com/phanuelehoussou-cloud/AnalyseComparative)** | Data &amp; Scraping | `Python` | Automated web scraping & comparative market analysis |
 
----
+</details>
 
-### 📊 GitHub Analytics
+<br />
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=phanuelehoussou-cloud&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0" alt="Phanuel's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phanuelehoussou-cloud&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&langs_count=8" alt="Top Languages" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=phanuelehoussou-cloud&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
+<!-- 03 · ENGINEERING TECH MATRIX -->
+<a id="stack"></a>
+<img src="./assets/section-stack.svg" width="100%" alt="Engineering Tech Matrix" />
 
----
+<img src="./assets/tech-matrix.svg" width="100%" alt="Tech Matrix and Live Language Distribution" />
 
-<div align="center">
-  <i>Always learning, always building. Open to collaborations, internships & impactful tech projects!</i>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave" />
+<br />
+
+<!-- 04 · LIVE TELEMETRY & ACTIVITY -->
+<a id="telemetry"></a>
+<img src="./assets/section-telemetry.svg" width="100%" alt="Live Telemetry and Activity" />
+
+<img src="./assets/telemetry.svg" width="100%" alt="Live GitHub Telemetry Dashboard" />
+
+<br />
+
+<!-- 05 · CONNECT & COLLABORATE -->
+<a id="connect"></a>
+<img src="./assets/section-connect.svg" width="100%" alt="Connect and Collaborate" />
+
+<p>
+  <a href="https://portfolio-ph-king.vercel.app"><img src="./assets/contact-portfolio.svg" width="24%" alt="Portfolio" /></a>
+  <a href="https://agentphai.vercel.app"><img src="./assets/contact-agent.svg" width="24%" alt="ph_king Live Demo" /></a>
+  <a href="mailto:phanuelehoussou@gmail.com"><img src="./assets/contact-email.svg" width="24%" alt="Email" /></a>
+  <a href="https://github.com/phanuelehoussou-cloud?tab=repositories"><img src="./assets/contact-github.svg" width="24%" alt="All Repositories" /></a>
+</p>
+
+<!-- FOOTER -->
+<img src="./assets/footer.svg" width="100%" alt="Phanuel Ehoussou Footer" />
+
 </div>
