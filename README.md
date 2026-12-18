@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Phanuel%20Ehoussou&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Full-Stack%20%26%20AI%20Builder&descAlignY=62&descSize=18" width="100%" alt="Phanuel Ehoussou Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=Phanuel%20Ehoussou&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20-%20Full-Stack%20and%20AI%20Builder&descAlignY=62&descSize=18" width="100%" alt="Phanuel Ehoussou Header Banner" />
 
   <a href="https://portfolio-ph-king.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+%26+AI+Agent+Builder;Software+Engineering+Student+%40+IIT+(C%C3%B4te+d'Ivoire);Building+AI+Assistants%2C+Web+%26+Desktop+Apps;Python+%E2%80%A2+TypeScript+%E2%80%A2+Java+%E2%80%A2+C%23+%E2%80%A2+React" alt="Typing SVG" />
