@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="86" viewBox="0 0 850 86" fill="none">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="850" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="50%" stop-color="#0E1B3A"/>
+      <stop offset="100%" stop-color="#131636"/>
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="848" height="84" rx="14" fill="url(#footGrad)" stroke="#1E293B"/>
+  <path d="M 1 56 Q 212 28, 425 54 T 849 48 L 849 85 L 1 85 Z" fill="#00E5FF" fill-opacity="0.06"/>
+  <path d="M 1 56 Q 212 28, 425 54 T 849 48" stroke="url(#waveLine)" stroke-width="1.6" fill="none" opacity="0.7"/>
+  <text x="425" y="34" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#E2E8F0">Always learning. Always shipping. Open to ambitious AI &amp; Software projects.</text>
+  <text x="425" y="66" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" fill="#7DD3FC" letter-spacing="1">PHANUEL EHOUSSOU · SELF-HOSTED SVG SYSTEM · AUTO-UPDATED BY GITHUB ACTIONS</text>
+</svg>

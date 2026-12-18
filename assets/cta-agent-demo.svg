@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="48" viewBox="0 0 418 48" fill="none">
+  <rect x="1" y="1" width="416" height="46" rx="11" fill="#071B2C" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1.2"/>
+  <circle cx="22" cy="24" r="4" fill="#00E5FF"/>
+  <text x="36" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#F8FAFC">Launch ph_king AI Agent Live</text>
+  <text x="36" y="37" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#94A3B8">agentphai.vercel.app · Interactive Web UI</text>
+  <text x="398" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700" fill="#00E5FF">↗</text>
+</svg>

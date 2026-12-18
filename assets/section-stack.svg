@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="42" viewBox="0 0 850 42" fill="none">
+  <rect x="0.5" y="0.5" width="849" height="41" rx="10" fill="#090F1E" stroke="#1E293B"/>
+  <rect x="12" y="10" width="4" height="22" rx="2" fill="#38BDF8"/>
+  <text x="26" y="25" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">// 03</text>
+  <text x="64" y="25" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC" letter-spacing="0.8">ENGINEERING TECH MATRIX</text>
+  <text x="834" y="25" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#64748B">4 DOMAINS + LIVE LANGUAGE RATIO</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="154" viewBox="0 0 850 154" fill="none">
+  <rect x="1" y="1" width="848" height="152" rx="14" fill="#081020" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="22" y="28" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981" letter-spacing="1">// RECRUITER SNAPSHOT · INTERNSHIP &amp; COLLABORATION BRIEF</text>
+
+  <text x="22" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC">Education</text>
+  <text x="22" y="75" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">B.Sc. Software Engineering (L2)</text>
+  <text x="22" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#38BDF8">Institut Ivoirien de Technologie (IIT)</text>
+
+  <line x1="286" y1="42" x2="286" y2="132" stroke="#1E293B"/>
+
+  <text x="308" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC">Core Engineering Focus</text>
+  <text x="308" y="75" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">• AI Agents, Voice LLMs &amp; Automation</text>
+  <text x="308" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">• Full-Stack Web (React, Fastify, Django)</text>
+  <text x="308" y="109" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">• Enterprise Desktop (JavaFX, C# + SQL)</text>
+
+  <line x1="596" y1="42" x2="596" y2="132" stroke="#1E293B"/>
+
+  <text x="618" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC">Availability &amp; Location</text>
+  <text x="618" y="75" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#6EE7B7">Open to Internships &amp; Remote Projects</text>
+  <text x="618" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Grand-Bassam / Abidjan (GMT)</text>
+  <text x="618" y="109" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">French (Native) · English (Working)</text>
+
+  <text x="22" y="135" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" fill="#64748B">Direct Contact: phanuelehoussou@gmail.com  |  Live Portfolio: portfolio-ph-king.vercel.app</text>
+</svg>
