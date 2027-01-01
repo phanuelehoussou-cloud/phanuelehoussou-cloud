@@ -85,7 +85,7 @@
   <text x="290" y="218" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">VOICE AI</text>
 
   <rect x="342" y="203" width="174" height="23" rx="6" fill="#111827" stroke="#334155"/>
-  <text x="429" y="218" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#CBD5E1">21 REPOS · 195+ CONTRIBS</text>
+  <text x="429" y="218" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#CBD5E1">22 REPOS · 197+ CONTRIBS</text>
 
   <!-- CLI Telemetry Prompt Line -->
   <rect x="32" y="236" width="484" height="24" rx="6" fill="#050811" stroke="#1E293B"/>

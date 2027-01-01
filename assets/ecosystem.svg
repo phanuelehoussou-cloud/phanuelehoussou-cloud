@@ -25,11 +25,11 @@
 
   <!-- 3 Bottom Mini Metric Pills -->
   <rect x="22" y="182" width="108" height="44" rx="9" fill="#0B182E" stroke="#00E5FF" stroke-opacity="0.35"/>
-  <text x="76" y="202" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#38BDF8">21+</text>
+  <text x="76" y="202" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#38BDF8">22+</text>
   <text x="76" y="218" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">PUBLIC REPOS</text>
 
   <rect x="140" y="182" width="116" height="44" rx="9" fill="#151332" stroke="#8B5CF6" stroke-opacity="0.4"/>
-  <text x="198" y="202" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#C4B5FD">195+</text>
+  <text x="198" y="202" text-anchor="middle" class="mono" font-size="15" font-weight="800" fill="#C4B5FD">197+</text>
   <text x="198" y="218" text-anchor="middle" class="mono" font-size="9" fill="#94A3B8">CONTRIBUTIONS</text>
 
   <rect x="266" y="182" width="102" height="44" rx="9" fill="#07221E" stroke="#10B981" stroke-opacity="0.4"/>
